@@ -1,0 +1,101 @@
+[{
+        "question": "What is the capital of Japan?",
+        "options": ["Seoul", "Tokyo", "Beijing", "Bangkok"],
+        "answer": "Tokyo"
+    },
+    {
+        "question": "Which element has the chemical symbol 'O'?",
+        "options": ["Oxygen", "Gold", "Silver", "Hydrogen"],
+        "answer": "Oxygen"
+    },
+    {
+        "question": "What is the largest ocean in the world?",
+        "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+        "answer": "Pacific"
+    },
+    {
+        "question": "Who wrote 'Romeo and Juliet'?",
+        "options": ["William Wordsworth", "William Shakespeare", "Jane Austen", "Charles Dickens"],
+        "answer": "William Shakespeare"
+    },
+    {
+        "question": "What is 9 x 9?",
+        "options": ["81", "72", "99", "90"],
+        "answer": "81"
+    },
+    {
+        "question": "Which planet is closest to the Sun?",
+        "options": ["Venus", "Earth", "Mercury", "Mars"],
+        "answer": "Mercury"
+    },
+    {
+        "question": "Which country is known for the Eiffel Tower?",
+        "options": ["Italy", "France", "Germany", "Spain"],
+        "answer": "France"
+    },
+    {
+        "question": "What is the boiling point of water?",
+        "options": ["90°C", "100°C", "110°C", "120°C"],
+        "answer": "100°C"
+    },
+    {
+        "question": "Which language is used to style web pages?",
+        "options": ["HTML", "Python", "CSS", "Java"],
+        "answer": "CSS"
+    },
+    {
+        "question": "How many continents are there on Earth?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7"
+    },
+    {
+        "question": "Which sport uses a bat and ball and is played on a pitch?",
+        "options": ["Tennis", "Basketball", "Cricket", "Football"],
+        "answer": "Cricket"
+    },
+    {
+        "question": "Who painted the Mona Lisa?",
+        "options": ["Leonardo da Vinci", "Pablo Picasso", "Vincent van Gogh", "Claude Monet"],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "question": "Which planet has rings around it?",
+        "options": ["Saturn", "Earth", "Mars", "Jupiter"],
+        "answer": "Saturn"
+    },
+    {
+        "question": "In which country is the Great Wall located?",
+        "options": ["India", "Japan", "China", "Russia"],
+        "answer": "China"
+    },
+    {
+        "question": "Which number is a prime number?",
+        "options": ["9", "11", "15", "21"],
+        "answer": "11"
+    },
+    {
+        "question": "What is the main ingredient in bread?",
+        "options": ["Rice", "Wheat", "Oats", "Corn"],
+        "answer": "Wheat"
+    },
+    {
+        "question": "Which animal is known as the 'King of the Jungle'?",
+        "options": ["Elephant", "Lion", "Tiger", "Gorilla"],
+        "answer": "Lion"
+    },
+    {
+        "question": "How many legs does a spider have?",
+        "options": ["6", "8", "10", "12"],
+        "answer": "8"
+    },
+    {
+        "question": "Which gas do plants use for photosynthesis?",
+        "options": ["Oxygen", "Carbon Monoxide", "Carbon Dioxide", "Nitrogen"],
+        "answer": "Carbon Dioxide"
+    },
+    {
+        "question": "What is the square root of 64?",
+        "options": ["6", "8", "10", "12"],
+        "answer": "8"
+    }
+]
